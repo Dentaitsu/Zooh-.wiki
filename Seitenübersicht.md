@@ -11,6 +11,8 @@ Buttons zur Karten-Seite, Ausleihe-Seite, Wetter-Seite und Tickets-Seite.
 Navigation über ein Hamburger-Menü.
 
 2. Karten-Seite
+![grafik](https://github.com/user-attachments/assets/9062dc56-3610-437a-8127-c8f9a04d4b23)
+
 
 Die Karten-Seite zeigt eine interaktive Karte des Zoos und enthält aktuelle Wetterinformationen.
 
@@ -21,6 +23,8 @@ Anzeige einer Zoo-Karte.
 Wetteranzeige basierend auf aktuellen Wetterdaten.
 
 3. Ausleihe-Seite
+![grafik](https://github.com/user-attachments/assets/137769a6-a530-4ffb-93d4-61af62102ad4)
+
 
 Auf dieser Seite können Besucher Gegenstände wie Regenschirme oder Jacken ausleihen.
 
@@ -31,6 +35,8 @@ Liste der verfügbaren Gegenstände.
 Gebühren- und Rückgabebedingungen.
 
 4. Wetter-Seite
+![grafik](https://github.com/user-attachments/assets/f600195e-02f5-44df-90b7-18d04a7a673c)
+
 
 Die Wetter-Seite zeigt das aktuelle Wetter sowie eine 7-Tage-Wetterprognose für Zürich.
 
@@ -41,6 +47,8 @@ Aktuelle Wetterdaten werden über eine API geladen.
 Diagramm mit der 7-Tage-Prognose.
 
 5. Tickets-Seite
+![grafik](https://github.com/user-attachments/assets/6e387032-e1da-4bd2-95de-04c0f5b2791c)
+
 
 Auf der Tickets-Seite können Besucher verschiedene Ticketoptionen auswählen und in einen Warenkorb legen.
 
