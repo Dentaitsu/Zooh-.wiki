@@ -44,7 +44,7 @@ Funktionen:
 
 Aktuelle Wetterdaten werden über eine API geladen.
 
-Diagramm mit der 7-Tage-Prognose.
+Diagramm mit der 5-Tage-Prognose.
 
 5. Tickets-Seite
 ![grafik](https://github.com/user-attachments/assets/6e387032-e1da-4bd2-95de-04c0f5b2791c)
