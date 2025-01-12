@@ -1,4 +1,6 @@
 1. Homepage
+![grafik](https://github.com/user-attachments/assets/553a5876-17ac-4160-b533-ce6dd54d995c)
+
 
 Die Startseite bietet Buttons zur Navigation auf die verschiedenen Seiten der App.
 
